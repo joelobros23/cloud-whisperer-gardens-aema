@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nimbus Botanica | Edible Floating Clouds</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+        .hero-gradient { background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="fixed w-full z-50 glass-nav border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold tracking-tighter text-indigo-900">NIMBUS BOTANICA</span>
+                </div>
+                <div class="hidden md:flex space-x-8 uppercase text-xs tracking-widest font-semibold">
+                    <a href="index.html" class="text-indigo-600 border-b-2 border-indigo-600 pb-1">Home</a>
+                    <a href="gallery.html" class="hover:text-indigo-600 transition-colors pb-1">Cloud Gallery</a>
+                    <a href="care-guide.html" class="hover:text-indigo-600 transition-colors pb-1">Care Guide</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-slate-600 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="relative h-screen flex items-center pt-20 overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.pexels.com/photos/30162584/pexels-photo-30162584.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Atmospheric Greenhouse" class="w-full h-full object-cover opacity-30">
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl">
+                    <span class="inline-block px-4 py-1 border border-indigo-200 rounded-full text-indigo-600 text-sm font-semibold mb-6 bg-indigo-50">Est. 2024 • Genetically Superior</span>
+                    <h1 class="text-5xl md:text-8xl font-bold text-slate-900 mb-6 leading-tight">Harvest the <br><span class="italic text-indigo-700">Atmosphere</span>.</h1>
+                    <p class="text-xl text-slate-600 mb-10 leading-relaxed max-w-xl">
+                        A boutique nursery engineering the impossible. Our proprietary "Cumulus-Cacti" don't bloom flowers—they manifest floating, flavored vapor-blooms. Sweet, airy, and entirely organic.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="gallery.html" class="bg-indigo-900 text-white px-8 py-4 rounded-full font-bold text-center hover:bg-indigo-800 transition-all shadow-xl shadow-indigo-200">View Current Cultivars</a>
+                        <a href="care-guide.html" class="border border-slate-300 bg-white/50 backdrop-blur-sm px-8 py-4 rounded-full font-bold text-center hover:bg-white transition-all">Maintenance Protocol</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <img src="https://images.pexels.com/photos/18276580/pexels-photo-18276580.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Ethereal Plant" class="rounded-3xl shadow-2xl">
+                    </div>
+                    <div>
+                        <h2 class="text-4xl font-bold mb-8">Redefining Bio-Gastronomy</h2>
+                        <div class="space-y-6 text-lg text-slate-600 leading-relaxed">
+                            <p>
+                                Every Nimbus plant is cross-bred with atmospheric moisture-retaining enzymes, allowing it to produce "puffs"—semi-solid clouds that detach and float within a controlled indoor environment.
+                            </p>
+                            <p>
+                                Each bloom carries a unique flavor profile, from the sugary wisps of the <strong>Vanilla Stratus</strong> to the sharp, citric notes of the <strong>Lemon Cirrus</strong>.
+                            </p>
+                            <ul class="space-y-4 pt-4">
+                                <li class="flex items-start">
+                                    <span class="h-6 w-6 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center mr-3 mt-1">✓</span>
+                                    <span>Zero-calorie, sensory dining experience.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="h-6 w-6 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center mr-3 mt-1">✓</span>
+                                    <span>Naturally humidifying and air-purifying.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="h-6 w-6 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center mr-3 mt-1">✓</span>
+                                    <span>Bioluminescent glows for evening ambiance.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-4">Seasonal Curations</h2>
+                    <p class="text-slate-600">Now available for pre-order. Limited genomic batches.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-4 rounded-3xl shadow-sm hover:shadow-xl transition-shadow group">
+                        <div class="overflow-hidden rounded-2xl mb-6">
+                            <img src="https://images.pexels.com/photos/10301548/pexels-photo-10301548.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Lavender Haze" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Lavender Haze Fern</h3>
+                        <p class="text-slate-500 text-sm mb-4">Produces edible purple mists with hints of honey and wild lavender.</p>
+                        <span class="text-indigo-600 font-bold">$285.00</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-3xl shadow-sm hover:shadow-xl transition-shadow group">
+                        <div class="overflow-hidden rounded-2xl mb-6">
+                            <img src="https://images.pexels.com/photos/37191061/pexels-photo-37191061.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Golden Hour Succulent" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Golden Hour Succulent</h3>
+                        <p class="text-slate-500 text-sm mb-4">Generates dense, golden clouds that taste of caramel and toasted saffron.</p>
+                        <span class="text-indigo-600 font-bold">$420.00</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-3xl shadow-sm hover:shadow-xl transition-shadow group">
+                        <div class="overflow-hidden rounded-2xl mb-6">
+                            <img src="https://images.pexels.com/photos/30162581/pexels-photo-30162581.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Midnight Mist" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Midnight Mist Palm</h3>
+                        <p class="text-slate-500 text-sm mb-4">Bioluminescent clouds with a cooling mint and dark cocoa finish.</p>
+                        <span class="text-indigo-600 font-bold">$550.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 border-b border-slate-800 pb-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <span class="text-2xl font-bold tracking-tighter block mb-6">NIMBUS BOTANICA</span>
+                    <p class="text-slate-400 max-w-sm">
+                        Advancing the horizon of indoor gardening through genetic innovation. We create art you can breathe, see, and taste.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-indigo-400">Navigation</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="index.html" class="hover:text-white">Home</a></li>
+                        <li><a href="gallery.html" class="hover:text-white">Gallery</a></li>
+                        <li><a href="care-guide.html" class="hover:text-white">Care Guide</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-indigo-400">Contact</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li>The High Labs, Floor 88</li>
+                        <li>Neo-Greenwich, NY</li>
+                        <li>contact@nimbus-botanica.io</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row justify-between items-center text-slate-500 text-sm">
+                <p>&copy; 2024 Nimbus Botanica. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Shipping Details</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
