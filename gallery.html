@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Specimen Gallery | Nebula Flora Nursery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
+        body { font-family: 'Outfit', sans-serif; background-color: #f0f4f8; }
+        .cloud-card:hover .cloud-overlay { opacity: 1; }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-semibold tracking-tighter text-indigo-600">NEBULA FLORA</div>
+            <div class="space-x-8 hidden md:flex font-medium">
+                <a href="index.html" class="hover:text-indigo-500 transition">Home</a>
+                <a href="gallery.html" class="text-indigo-600 transition border-b-2 border-indigo-600">Gallery</a>
+                <a href="care-guide.html" class="hover:text-indigo-500 transition">Care Guide</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-16 px-6 text-center bg-gradient-to-b from-indigo-50 to-white">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Atmospheric Specimens</h1>
+        <p class="text-slate-600 max-w-2xl mx-auto italic">Explore our latest harvest of edible cirrus and flavored nimbus formations, genetically engineered to float within your domestic airspace.</p>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 pb-24">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Gallery Item 1 -->
+            <div class="group relative overflow-hidden rounded-2xl bg-white shadow-sm transition hover:shadow-xl">
+                <img src="https://images.pexels.com/photos/18276580/pexels-photo-18276580.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Violet Altocumulus" class="w-full h-80 object-cover transition duration-500 group-hover:scale-110">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">The Lavender Drift</h3>
+                    <p class="text-sm text-slate-500 mb-2">Species: *Nephelae Violacea*</p>
+                    <p class="text-slate-600">A slow-drifting bloom with the flavor of wild honey and pressed violets.</p>
+                </div>
+            </div>
+
+            <!-- Gallery Item 2 -->
+            <div class="group relative overflow-hidden rounded-2xl bg-white shadow-sm transition hover:shadow-xl">
+                <img src="https://images.pexels.com/photos/37191061/pexels-photo-37191061.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Golden Stratus" class="w-full h-80 object-cover transition duration-500 group-hover:scale-110">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">Sunset Saffron</h3>
+                    <p class="text-sm text-slate-500 mb-2">Species: *Aura Aurum*</p>
+                    <p class="text-slate-600">Low-hanging gold clouds that release a warm, spiced citrus vapor when harvested.</p>
+                </div>
+            </div>
+
+            <!-- Gallery Item 3 -->
+            <div class="group relative overflow-hidden rounded-2xl bg-white shadow-sm transition hover:shadow-xl">
+                <img src="https://images.pexels.com/photos/30162584/pexels-photo-30162584.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Rose Cirrus" class="w-full h-80 object-cover transition duration-500 group-hover:scale-110">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">Blush Mist</h3>
+                    <p class="text-sm text-slate-500 mb-2">Species: *Cirrus Rosacea*</p>
+                    <p class="text-slate-600">Delicate, wispy filaments tasting of lychee and morning dew.</p>
+                </div>
+            </div>
+
+            <!-- Gallery Item 4 -->
+            <div class="group relative overflow-hidden rounded-2xl bg-white shadow-sm transition hover:shadow-xl">
+                <img src="https://images.pexels.com/photos/30162586/pexels-photo-30162586.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Twilight Nimbus" class="w-full h-80 object-cover transition duration-500 group-hover:scale-110">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">Midnight Indigo</h3>
+                    <p class="text-sm text-slate-500 mb-2">Species: *Nimbus Nocturna*</p>
+                    <p class="text-slate-600">Dense, nutrient-rich puffs that glow faintly under moonlight. Tastes of dark berries.</p>
+                </div>
+            </div>
+
+            <!-- Gallery Item 5 -->
+            <div class="group relative overflow-hidden rounded-2xl bg-white shadow-sm transition hover:shadow-xl">
+                <img src="https://images.pexels.com/photos/36845783/pexels-photo-36845783.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Emerald Cumulus" class="w-full h-80 object-cover transition duration-500 group-hover:scale-110">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">Matcha Billow</h3>
+                    <p class="text-sm text-slate-500 mb-2">Species: *Cumulus Viridis*</p>
+                    <p class="text-slate-600">Vibrant green clusters that provide a natural caffeine-like energy when consumed.</p>
+                </div>
+            </div>
+
+            <!-- Gallery Item 6 -->
+            <div class="group relative overflow-hidden rounded-2xl bg-white shadow-sm transition hover:shadow-xl">
+                <img src="https://images.pexels.com/photos/30162581/pexels-photo-30162581.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Azure Drift" class="w-full h-80 object-cover transition duration-500 group-hover:scale-110">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">Celestial Blue</h3>
+                    <p class="text-sm text-slate-500 mb-2">Species: *Caelum Fragaria*</p>
+                    <p class="text-slate-600">Cooling mint-vanilla clouds that stabilize room temperature as they grow.</p>
+                </div>
+            </div>
+
+            <!-- Gallery Item 7 -->
+            <div class="group relative overflow-hidden rounded-2xl bg-white shadow-sm transition hover:shadow-xl">
+                <img src="https://images.pexels.com/photos/30162547/pexels-photo-30162547.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Pearl Mist" class="w-full h-80 object-cover transition duration-500 group-hover:scale-110">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">Opalescent Puff</h3>
+                    <p class="text-sm text-slate-500 mb-2">Species: *Nebula Margaritifera*</p>
+                    <p class="text-slate-600">A multi-tonal cloud with shifting flavors of pear and champagne.</p>
+                </div>
+            </div>
+
+            <!-- Gallery Item 8 -->
+            <div class="group relative overflow-hidden rounded-2xl bg-white shadow-sm transition hover:shadow-xl">
+                <img src="https://images.pexels.com/photos/10301548/pexels-photo-10301548.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Ruby Haze" class="w-full h-80 object-cover transition duration-500 group-hover:scale-110">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">Crimson Vapor</h3>
+                    <p class="text-sm text-slate-500 mb-2">Species: *Vapor Ruber*</p>
+                    <p class="text-slate-600">Sharp, tart pomegranate flavors in a dense, low-floating formation.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0">
+                <span class="text-white font-bold text-xl tracking-tighter">NEBULA FLORA</span>
+                <p class="text-sm">Cultivating the sky, one plant at a time.</p>
+            </div>
+            <div class="flex space-x-6 text-sm">
+                <a href="index.html" class="hover:text-white transition">Home</a>
+                <a href="gallery.html" class="hover:text-white transition">Gallery</a>
+                <a href="care-guide.html" class="hover:text-white transition">Care Guide</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-8 pt-8 border-t border-slate-800 text-xs text-center">
+            &copy; 2023 Nebula Flora Nursery. All atmospheric rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
